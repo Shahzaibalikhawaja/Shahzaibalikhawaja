@@ -28,6 +28,7 @@ Backend, Cloud Infrastructure & AI Systems Engineer with **3+ years of productio
 
 | System | Domain | What I Built |
 | :--- | :--- | :--- |
+| **[`MedoBill`](https://medobill.com)** | US Healthcare AI RCM | **Senior Backend Engineer (Contract)** — Built autonomous 12-stage US medical billing workflows, AI payer voice-agent orchestration (IVR navigation & claim resolution), and usage-metered SaaS APIs for US doctors & hospitals. |
 | **[`shaz.cc`](https://shaz.cc)** | Flagship Platform | Multi-page React 19 + TypeScript engineering command center with custom 60fps 3D CAD Quadcopter canvas, live simulators, Zsh shell, and automated Playwright + Axe WCAG AA test suite. |
 | **Sauced** | Production Mobile API | Live App Store & Play Store backend serving **5,000+ sauces** (**480+ commits**) — reviews, brand dashboards, rewards/coupons engine, store approval workflows, and AWS S3 + Firebase. |
 | **EkoMind AI** | Clinical RAG & LLM | FastAPI therapeutic AI companion running **RAG over 174 clinical case files** with **Qdrant** vector similarity, SSE streaming chat, EN/FR localization, and Docker deployment. |
